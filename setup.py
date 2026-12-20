@@ -170,6 +170,8 @@ class BuildExt(build_ext):
 setup(
     name="zenith_viz",
     version=__version__,
+    license="LicenseRef-MITNC-1.0",
+    license_files=["LICENSE"],
     author="Michael Pfaffenberger",
     author_email="mike.pfaffenberger@gmail.com",
     url="https://github.com/mpfaffenberger/zenith-viz",
